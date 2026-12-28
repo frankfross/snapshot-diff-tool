@@ -1,0 +1,2 @@
+# No runtime dependencies (standard library only).
+# For running the tests: pip install pytest

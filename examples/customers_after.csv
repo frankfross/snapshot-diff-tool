@@ -1,0 +1,6 @@
+customer_id,name,city,plan,monthly_spend,updated_at
+1,Ana Ruiz,San Jose,pro,49.00,2026-12-08
+2,Ben Carter,Austin,pro,49.00,2026-12-08
+3,Chen Wei,Portland,pro,49.00,2026-12-08
+5,Eli Novak,Chicago,team,149.00,2026-12-08
+6,Farah Iqbal,Boston,free,0.00,2026-12-08
